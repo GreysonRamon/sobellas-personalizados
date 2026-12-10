@@ -1,0 +1,24 @@
+# ==========================================================================
+# Arquivos que o Git DEVE IGNORAR (não vão para o GitHub)
+# --------------------------------------------------------------------------
+# - Arquivos do sistema e do editor: lixo que só existe no seu PC.
+# - Arquivos com senhas: nunca suba senha para o GitHub, nem "só local".
+# ==========================================================================
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor de código (VS Code)
+.vscode/
+
+# Configurações locais com senhas (se um dia você criar um arquivo
+# config.local.php com a senha real do servidor, ele fica fora do Git)
+.env
+config.local.php
+
+# Backup e arquivos temporários
+*.bak
+*.tmp
+~*
