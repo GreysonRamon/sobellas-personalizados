@@ -1,0 +1,66 @@
+/* ==========================================================================
+   SOBELLAS PERSONALIZADOS - folha de estilo (CSS)
+   --------------------------------------------------------------------------
+   O QUE E ISTO?
+   Aqui fica TODA a aparencia da pagina: cores, tamanhos, espacos e o
+   formato dos cartoes de produto. O index.php carrega este arquivo com:
+       <link rel="stylesheet" href="assets/css/style.css">
+
+   O QUE FOI CONSERTADO AQUI?
+   Este arquivo tinha um erro de copia-e-cola: a folha de estilo inteira
+   estava colada DE NOVO dentro da regra do botao (.btn-warning, linhas
+   33 a 77 do arquivo antigo). O navegador ignorava essa parte duplicada,
+   entao a pagina ate funcionava, mas o arquivo estava confuso e maior
+   que o necessario. A copia foi removida; sobrou so uma versao de cada
+   regra. O caminho '../img/fundo.jpg' significa: "volte uma pasta (de
+   css para assets) e entre na pasta img". E o arquivo se chama .jpg
+   porque a imagem e, de verdade, um JPEG (antes ela se chamava .png).
+   ========================================================================== */
+
+body {
+    background-color: #fff5f8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #555;
+}
+
+.hero-banner {
+    background: linear-gradient(rgba(255, 182, 193, 0.75), rgba(255, 192, 203, 0.85)), url('../img/fundo.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #4a2e35;
+    padding: 40px 20px;
+    border-radius: 0 0 25px 25px;
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.3);
+}
+
+.card-produto {
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(255, 182, 193, 0.15);
+    background-color: #ffffff;
+}
+
+.badge-cat {
+    background-color: #ffe4e1;
+    color: #d14975;
+    font-weight: 600;
+}
+
+.btn-warning {
+    background-color: #ffb6c1 !important;
+
+
+    border-color: #ffb6c1 !important;
+    color: #5a2a38 !important;
+    font-weight: bold;
+}
+
+.btn-warning:hover {
+    background-color: #ff9aa2 !important;
+    border-color: #ff9aa2 !important;
+}
+
+.cart-fixed {
+    position: sticky;
+    top: 20px;
+}
